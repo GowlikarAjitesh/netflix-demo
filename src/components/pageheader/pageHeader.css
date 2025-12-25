@@ -1,0 +1,55 @@
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0.75rem;
+}
+.left-container{
+    margin-left: 8rem;
+}
+.logo{
+    color: red;
+    height: 3rem;
+}
+
+.right-container{
+    margin-right: 8rem;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.header-btn {
+    border: none;
+    width: 9rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown-btn{
+    color: white;
+    background-color: black;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+.dropdown-btn:hover{
+    background-color: black;
+    color: white;
+}
+
+.dropdown-img{
+    width: 20px;
+    margin-right: 10px;
+    color: white;
+}
+
+.signin-btn{
+    background-color: red;
+    border: none;
+    width: 5rem;
+    font-weight: 500;
+}

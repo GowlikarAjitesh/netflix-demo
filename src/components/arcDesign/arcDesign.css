@@ -1,0 +1,13 @@
+.arc-design-container {
+  width: 85rem;
+  margin: 5rem;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.arc-design-img {
+  width: 100%;
+  height: 130px;
+  display: block;
+  color: red; /* arc color */
+}

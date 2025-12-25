@@ -1,0 +1,89 @@
+.hero-container{
+    flex: 1;
+    height: 100%;
+    color: white;
+    text-align: center;
+    margin: auto;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hero-container h1{
+    font-weight: bolder;
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+.hero-container h3{
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.input-block{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    height: 4rem;
+    width: 100%;
+}
+.input-block input{
+    padding: 15px;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    width: 30rem;
+    height: inherit;
+    border-radius: 5px;
+    background-color: black;
+    border: 1px solid grey;
+    color: white;
+}
+input::placeholder {
+  color: gray;
+  opacity: 1; /* required for Firefox */
+}
+input:focus {
+  /* background-color: black; */
+  outline: none; /* remove blue default */
+}
+input:-webkit-autofill {
+  box-shadow: 0 0 0 1000px black inset;
+  -webkit-text-fill-color: white;
+}
+
+.input-block button{
+    font-weight: bold;
+    padding: 15px 20px;
+    font-size: 1.5rem;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    cursor: pointer;
+    height: inherit;
+    border-radius: 5px;
+    display: flex;
+}
+
+
+.get-started-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.get-started-btn div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-left: 0.5rem;
+    font-size: medium;
+}   
+.get-started-btn div svg{
+    width: inherit;
+    height: inherit;
+}

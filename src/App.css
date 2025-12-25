@@ -1,0 +1,7 @@
+.app {
+  
+  background-image: url('../src/assets/wallpaper_large.jpg');
+  min-height: 100vh;        /* full screen */
+  display: flex;
+  flex-direction: column;  /* vertical layout */
+}
